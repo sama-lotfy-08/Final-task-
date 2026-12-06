@@ -1,0 +1,42 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>تاسك2 -التقرير البحثي </title>
+  <link rel="stylesheet" 
+    href="style.css"> 
+</head>
+<body>
+    <h1>ولمسات الجمال css لغة </h1>
+    <p>اسم الطالبه : سما لطفي زكي محمود </p>
+    <p>الرقم الجامعي : 2500142</p>
+    <h2>المقدمه</h2>
+    <p>التي تضيف لمسات الجماليه CSS هل تساءلت يوما كيف تتغير الوان صفحات الويب؟ يرجع ذلك الي لغة </p>
+    <h3>الموضوع </h3>
+<p>هي لغة تصميم وتنسيق تستخدم لتحديد مظهر وطريقه عرض المستندات المكتوبه بلغات الهيكله مثل HTML:CSS لغة</p>
+    <p>دورها: تنسيق المظهر، تحديد الخطوط ،التجاوب مع الشاشات ،اضافه حركات وتاثيرات</p>                                                                                
+    <table border="3">
+        <tr>
+            <th>لغة</th>
+            <th>الاستخدام</th>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>هي المسؤوله عن تلوين النصوص و تغير حجم وانواع الخطوط</td>
+        </tr>
+        <tr>
+            <td>HTML</td>
+            <td>هي التي تخبر المتصفح ان هذا العنصر عباره عن عنوان وهذا فقره نصيه وتلك صوره او زر او جدول ولكت دون اي الوان او ترتيب متناسق </td>
+        </tr>
+      <button id="welcome-btn"
+        type="button">مرحبا بكم </button>
+      <p id="welcome-msg"></p> 
+      <script>
+        const btn = document.getElementById("welcome-btn");
+        const msg = document.getElementById("welcome-msg");
+        btn.addEventListener("click",function(){
+          msg.textContent =" مرحبا بكم في التقرير البحثي";
+          }); 
+         </script>                    
+</body>
+    </html>
